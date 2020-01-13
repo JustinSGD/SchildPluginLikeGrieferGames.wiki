@@ -1,1 +1,1 @@
-e
+[Home](https://github.com/JustinSGD/SchildPluginLikeGrieferGames/wiki)
